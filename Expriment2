@@ -1,0 +1,73 @@
+#include<stdio.h>
+int main(){
+int a ,b ,res,choice;
+printf("
+=====BITWISE OPERATION=====\n
+");
+printf("Enter yourfirst number:
+");
+scanf("%d"
+,&a);
+printf("Enter yoursecond number:
+");
+scanf("%d"
+,&b);
+printf("\n-----MENU-----\n
+");
+printf("1.Bitwise AND(&)\n
+");
+printf("2.Bitwise OR (|)\n
+");
+printf("3.Bitwise XOR(^)\n
+");
+printf("4.Bitwise NOT (~)\n
+");
+printf("5.left shift(<<)\n
+");
+printf("5.rightshift(>>)\n
+");
+printf("
+enter your choice:
+");
+scanf("%d"
+,&choice);
+switch(choice)
+{case 1:
+res = a&b;
+printf("Bitwise ANDresult= %d"
+,res);
+break;
+case 2:
+res = a|b;
+printf("Bitwise ORresult= %d"
+,res);
+break;
+case 3:case 4:
+if(b!=0)
+{
+res = a/b;
+printf("Result=%d"
+,res);
+}
+else
+{
+printf("Division by zero is not possible.");
+}
+break;
+case 5:
+if(b!=0)
+{
+res = a%b;
+printf("Result=%d"
+,res);
+}
+else
+{
+printf("
+modulus by zero is not possible
+")
+}
+break;
+default:
+printf("invalid choice.");}
+return 0; }
